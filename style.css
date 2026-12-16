@@ -1,0 +1,71 @@
+/* Public pages for the App Store listing: privacy policy and support. Brand colors from Palette (AppStyle.swift). */
+:root {
+  --accent: #0E5A64;
+  --hero-from: #0B3F4A;
+  --hero-to: #136A73;
+  --gold: #F6B94A;
+  --bg: #F2F2F7;
+  --card: #FFFFFF;
+  --text: #1C1C1E;
+  --muted: #6C6C70;
+  --line: #E5E5EA;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent: #4FBFC6;
+    --bg: #000000;
+    --card: #1C1C1E;
+    --text: #F2F2F7;
+    --muted: #98989F;
+    --line: #38383A;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Hebrew", "Segoe UI", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+header {
+  background: linear-gradient(135deg, var(--hero-from), var(--hero-to));
+  color: #fff;
+  padding: 40px 20px 32px;
+}
+header .inner, main { max-width: 720px; margin: 0 auto; }
+header a.brand { display: flex; align-items: center; gap: 14px; color: #fff; text-decoration: none; }
+header img { width: 56px; height: 56px; border-radius: 13px; }
+header .name { font-size: 24px; font-weight: 700; }
+header .tagline { opacity: .85; font-size: 15px; }
+header h1 { margin: 28px 0 4px; font-size: 32px; line-height: 1.2; }
+header .updated { opacity: .8; font-size: 14px; }
+main { padding: 24px 20px 48px; }
+section {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 20px 22px;
+  margin-bottom: 16px;
+}
+h2 { font-size: 20px; margin: 0 0 8px; }
+h3 { font-size: 17px; margin: 18px 0 2px; }
+section > :last-child { margin-bottom: 0; }
+p { margin: 0 0 10px; }
+ul { margin: 0; padding-inline-start: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--accent); }
+.summary li::marker { color: var(--gold); }
+.contact { font-size: 19px; font-weight: 600; }
+nav.links { display: flex; gap: 12px; flex-wrap: wrap; }
+nav.links a {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 14px 18px;
+  text-decoration: none;
+  font-weight: 600;
+  flex: 1 1 200px;
+}
+footer { color: var(--muted); font-size: 14px; text-align: center; padding: 0 20px 32px; }
+footer a { color: var(--muted); }
