@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>סולם הכסף</title>
+<link rel="icon" href="/moneyladder/favicon.png">
+<link rel="stylesheet" href="/moneyladder/style.css">
+</head>
+<body>
+<header>
+  <div class="inner">
+    <a class="brand" href="/moneyladder/"><img src="/moneyladder/icon.png" alt=""><span><span class="name">סולם הכסף</span><br><span class="tagline">תקציב, קניות וחיסכון לבית</span></span></a>
+    <h1 id="title">הדף לא נמצא</h1>
+  </div>
+</header>
+<main>
+  <section>
+    <p id="text">אולי הקישור השתנה. אפשר לחזור ל<a href="/moneyladder/">דף הבית</a>.</p>
+  </section>
+</main>
+<script>
+  // Links to /moneyladder/open/… open the app when it is installed; here they arrive only without it.
+  if (location.pathname.indexOf('/moneyladder/open/') === 0) {
+    document.getElementById('title').textContent = 'הקישור נפתח באפליקציה';
+    document.getElementById('text').textContent = 'הקישור הזה פותח מסך בסולם הכסף. כדי להשתמש בו, פתחו אותו באייפון שבו האפליקציה מותקנת.';
+  }
+</script>
+</body>
+</html>
